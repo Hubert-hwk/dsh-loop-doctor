@@ -3,11 +3,11 @@
  * sediment-record builder. Everything here is the "write with a decision"
  * path — auto-apply (policy) is the sibling path in the plugin entry.
  *
- * @module @deepseek-ai/dsh-loop-doctor-apply/review
+ * @module @hubert-hwk/dsh-loop-doctor-apply/review
  */
 
-import type { AdvisableSuggestion } from '@deepseek-ai/dsh-loop-doctor-advisor'
-import { acceptedFixId, appendAcceptedFix, type AcceptedFix } from '@deepseek-ai/dsh-loop-doctor-advisor'
+import type { AdvisableSuggestion } from '@hubert-hwk/dsh-loop-doctor-advisor'
+import { acceptedFixId, appendAcceptedFix, type AcceptedFix } from '@hubert-hwk/dsh-loop-doctor-advisor'
 import { ReviewLedger } from './ledger.ts'
 
 /**

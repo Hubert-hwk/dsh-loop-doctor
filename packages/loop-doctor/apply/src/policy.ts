@@ -13,10 +13,10 @@
  *
  * Everything else stays `pending` in the review ledger for a human decision.
  *
- * @module @deepseek-ai/dsh-loop-doctor-apply/policy
+ * @module @hubert-hwk/dsh-loop-doctor-apply/policy
  */
 
-import type { AdvisableSuggestion } from '@deepseek-ai/dsh-loop-doctor-advisor'
+import type { AdvisableSuggestion } from '@hubert-hwk/dsh-loop-doctor-advisor'
 
 /** The auto-apply switch and its confidence gate. */
 export interface ApplyPolicyConfig {

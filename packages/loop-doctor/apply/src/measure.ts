@@ -13,12 +13,12 @@
  * session itself; for human-approved fixes it is the first session observed
  * after the fix entered the accepted set. The sample's `detail` says which.
  *
- * @module @deepseek-ai/dsh-loop-doctor-apply/measure
+ * @module @hubert-hwk/dsh-loop-doctor-apply/measure
  */
 
-import type { AdvisableSuggestion } from '@deepseek-ai/dsh-loop-doctor-advisor'
-import { acceptedFixId } from '@deepseek-ai/dsh-loop-doctor-advisor'
-import type { DetourKind } from '@deepseek-ai/dsh-loop-doctor-detector'
+import type { AdvisableSuggestion } from '@hubert-hwk/dsh-loop-doctor-advisor'
+import { acceptedFixId } from '@hubert-hwk/dsh-loop-doctor-advisor'
+import type { DetourKind } from '@hubert-hwk/dsh-loop-doctor-detector'
 
 /** Directional comparison of the post-acceptance average to the baseline. */
 export type EffectivenessTrend = 'improved' | 'unchanged' | 'worsened'

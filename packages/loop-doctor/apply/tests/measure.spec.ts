@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest'
-import type { AdvisableSuggestion } from '@deepseek-ai/dsh-loop-doctor-advisor'
-import { EffectivenessTracker } from '@deepseek-ai/dsh-loop-doctor-apply'
+import type { AdvisableSuggestion } from '@hubert-hwk/dsh-loop-doctor-advisor'
+import { EffectivenessTracker } from '@hubert-hwk/dsh-loop-doctor-apply'
 
 function suggestion(partial: Partial<AdvisableSuggestion> = {}): AdvisableSuggestion {
   return {

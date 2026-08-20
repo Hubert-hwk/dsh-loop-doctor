@@ -1,5 +1,5 @@
 {
-  "name": "@deepseek-ai/dsh-loop-doctor-detector",
+  "name": "@hubert-hwk/dsh-loop-doctor-detector",
   "description": "Reads dsh's SessionEvent log and detects agent detours (retry storms, tool misuse, context thrash, prompt bloat, effect churn) with deterministic rules — no LLM involved.",
   "version": "0.1.0-rc.5",
   "publishConfig": {
@@ -15,20 +15,18 @@
   "types": "lib/types/index.d.ts",
   "exports": {
     ".": {
-      "types": "./lib/types/index.d.ts",
+      "types": "./lib/index.d.ts",
       "default": "./lib/index.js"
     },
     "./invariant": {
-      "types": "./lib/types/invariant.d.ts",
+      "types": "./lib/invariant.d.ts",
       "default": "./lib/invariant.js"
     },
     "./src/*": "./src/*",
     "./package.json": "./package.json"
   },
   "files": [
-    "lib/index.js",
-    "lib/invariant.js",
-    "lib/types/**/*.d.ts"
+    "lib"
   ],
   "license": "MIT",
   "dependencies": {
@@ -48,5 +46,9 @@
     "@deepseek-ai/dsh-subagent": "^0.1.0-rc.8",
     "@deepseek-ai/dsh-hook-protocol": "^0.1.0-rc.8",
     "@deepseek-ai/dsh-llm": "^0.1.0-rc.8"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.build.json",
+    "prepublishOnly": "pnpm run build"
   }
 }

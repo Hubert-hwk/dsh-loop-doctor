@@ -24,14 +24,14 @@
     "noUnusedParameters": true,
     "types": ["node"],
     "paths": {
-      "@deepseek-ai/dsh-loop-doctor-detector": ["./packages/loop-doctor/detector/src"],
-      "@deepseek-ai/dsh-loop-doctor-detector/*": ["./packages/loop-doctor/detector/src/*"],
-      "@deepseek-ai/dsh-loop-doctor-advisor": ["./packages/loop-doctor/advisor/src"],
-      "@deepseek-ai/dsh-loop-doctor-advisor/*": ["./packages/loop-doctor/advisor/src/*"],
-      "@deepseek-ai/dsh-loop-doctor-apply": ["./packages/loop-doctor/apply/src"],
-      "@deepseek-ai/dsh-loop-doctor-apply/*": ["./packages/loop-doctor/apply/src/*"],
-      "@deepseek-ai/dsh-loop-doctor-tool": ["./packages/loop-doctor/tool-diagnose/src"],
-      "@deepseek-ai/dsh-loop-doctor-tool/*": ["./packages/loop-doctor/tool-diagnose/src/*"]
+      "@hubert-hwk/dsh-loop-doctor-detector": ["./packages/loop-doctor/detector/src"],
+      "@hubert-hwk/dsh-loop-doctor-detector/*": ["./packages/loop-doctor/detector/src/*"],
+      "@hubert-hwk/dsh-loop-doctor-advisor": ["./packages/loop-doctor/advisor/src"],
+      "@hubert-hwk/dsh-loop-doctor-advisor/*": ["./packages/loop-doctor/advisor/src/*"],
+      "@hubert-hwk/dsh-loop-doctor-apply": ["./packages/loop-doctor/apply/src"],
+      "@hubert-hwk/dsh-loop-doctor-apply/*": ["./packages/loop-doctor/apply/src/*"],
+      "@hubert-hwk/dsh-loop-doctor-tool": ["./packages/loop-doctor/tool-diagnose/src"],
+      "@hubert-hwk/dsh-loop-doctor-tool/*": ["./packages/loop-doctor/tool-diagnose/src/*"]
     }
   }
 }

@@ -9,10 +9,10 @@
  * `rejected` means a human declined it. Writes are whole-file rewrites via a
  * temp file + rename, so a crash mid-write cannot truncate the ledger.
  *
- * @module @deepseek-ai/dsh-loop-doctor-apply/ledger
+ * @module @hubert-hwk/dsh-loop-doctor-apply/ledger
  */
 
-import type { AdvisableSuggestion } from '@deepseek-ai/dsh-loop-doctor-advisor'
+import type { AdvisableSuggestion } from '@hubert-hwk/dsh-loop-doctor-advisor'
 
 /** Lifecycle of a ledger entry: terminal except `pending`. */
 /** Lifecycle of a ledger entry: terminal except `pending`. */

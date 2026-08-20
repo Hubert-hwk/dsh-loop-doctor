@@ -3,7 +3,7 @@ import { Context } from '@deepseek-ai/cordis'
 import { SessionId } from '@deepseek-ai/dsh-session'
 import { CallId } from '@deepseek-ai/dsh-llm'
 import { mountAgentLoopTestDependencies } from '@deepseek-ai/dsh-agent-loop-testkit'
-import * as DiagnoseTool from '@deepseek-ai/dsh-loop-doctor-tool'
+import * as DiagnoseTool from '@hubert-hwk/dsh-loop-doctor-tool'
 import {
   llmRetry,
   stepStart,
@@ -126,7 +126,7 @@ describe('sediment re-read per call', () => {
     const { mkdtemp, rm } = await import('node:fs/promises')
     const { tmpdir } = await import('node:os')
     const nodePath = await import('node:path')
-    const { acceptedFixId, appendAcceptedFix } = await import('@deepseek-ai/dsh-loop-doctor-advisor')
+    const { acceptedFixId, appendAcceptedFix } = await import('@hubert-hwk/dsh-loop-doctor-advisor')
     const dir = await mkdtemp(nodePath.join(tmpdir(), 'loop-doctor-tool-sediment-'))
     const sedimentFile = nodePath.join(dir, 'accepted-fixes.jsonl')
     try {

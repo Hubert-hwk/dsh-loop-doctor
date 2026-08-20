@@ -2,8 +2,8 @@ import { describe, expect, it } from 'vitest'
 import { mkdtemp, readFile, rm } from 'node:fs/promises'
 import { tmpdir } from 'node:os'
 import { join } from 'node:path'
-import type { DetourSignal } from '@deepseek-ai/dsh-loop-doctor-detector'
-import { BUILTIN_FIX_PATTERNS } from '@deepseek-ai/dsh-loop-doctor-advisor'
+import type { DetourSignal } from '@hubert-hwk/dsh-loop-doctor-detector'
+import { BUILTIN_FIX_PATTERNS } from '@hubert-hwk/dsh-loop-doctor-advisor'
 import {
   acceptedFixId,
   appendAcceptedFix,
@@ -11,8 +11,8 @@ import {
   mergePatterns,
   parseAcceptedFix,
   type AcceptedFix,
-} from '@deepseek-ai/dsh-loop-doctor-advisor'
-import { suggestFor } from '@deepseek-ai/dsh-loop-doctor-advisor'
+} from '@hubert-hwk/dsh-loop-doctor-advisor'
+import { suggestFor } from '@hubert-hwk/dsh-loop-doctor-advisor'
 
 /** A scratch sediment file per test. */
 async function scratchFile(): Promise<{ dir: string; file: string; cleanup: () => Promise<void> }> {

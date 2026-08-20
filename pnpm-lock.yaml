@@ -26,12 +26,12 @@ importers:
 
   packages/loop-doctor/advisor:
     dependencies:
-      '@deepseek-ai/dsh-loop-doctor-detector':
-        specifier: workspace:^
-        version: link:../detector
       '@deepseek-ai/schemastery':
         specifier: ^3.18.1
         version: 3.18.1
+      '@hubert-hwk/dsh-loop-doctor-detector':
+        specifier: workspace:^
+        version: link:../detector
     devDependencies:
       '@deepseek-ai/cordis':
         specifier: ^4.0.1
@@ -45,12 +45,12 @@ importers:
 
   packages/loop-doctor/apply:
     dependencies:
-      '@deepseek-ai/dsh-loop-doctor-advisor':
-        specifier: workspace:^
-        version: link:../advisor
       '@deepseek-ai/schemastery':
         specifier: ^3.18.1
         version: 3.18.1
+      '@hubert-hwk/dsh-loop-doctor-advisor':
+        specifier: workspace:^
+        version: link:../advisor
     devDependencies:
       '@deepseek-ai/cordis':
         specifier: ^4.0.1
@@ -58,12 +58,12 @@ importers:
       '@deepseek-ai/dsh-invariants':
         specifier: ^0.1.0-rc.8
         version: 0.1.0-rc.8(@deepseek-ai/cordis@4.0.1)
-      '@deepseek-ai/dsh-loop-doctor-detector':
-        specifier: workspace:^
-        version: link:../detector
       '@deepseek-ai/dsh-session':
         specifier: ^0.1.0-rc.8
         version: 0.1.0-rc.8(fbdb1d988541b64ff002d18c4ded7293)
+      '@hubert-hwk/dsh-loop-doctor-detector':
+        specifier: workspace:^
+        version: link:../detector
 
   packages/loop-doctor/detector:
     dependencies:
@@ -98,12 +98,12 @@ importers:
 
   packages/loop-doctor/tool-diagnose:
     dependencies:
-      '@deepseek-ai/dsh-loop-doctor-advisor':
-        specifier: workspace:^
-        version: link:../advisor
       '@deepseek-ai/schemastery':
         specifier: ^3.18.1
         version: 3.18.1
+      '@hubert-hwk/dsh-loop-doctor-advisor':
+        specifier: workspace:^
+        version: link:../advisor
     devDependencies:
       '@deepseek-ai/cordis':
         specifier: ^4.0.1
@@ -117,15 +117,15 @@ importers:
       '@deepseek-ai/dsh-llm':
         specifier: ^0.1.0-rc.8
         version: 0.1.0-rc.8(@deepseek-ai/cordis@4.0.1)(@deepseek-ai/dsh-attachment@0.1.0-rc.8(@deepseek-ai/cordis@4.0.1)(@deepseek-ai/dsh-brand@0.1.0-rc.8(@deepseek-ai/cordis@4.0.1)(@deepseek-ai/dsh-invariants@0.1.0-rc.8(@deepseek-ai/cordis@4.0.1)))(@deepseek-ai/dsh-invariants@0.1.0-rc.8(@deepseek-ai/cordis@4.0.1)))(@deepseek-ai/dsh-brand@0.1.0-rc.8(@deepseek-ai/cordis@4.0.1)(@deepseek-ai/dsh-invariants@0.1.0-rc.8(@deepseek-ai/cordis@4.0.1)))(@deepseek-ai/dsh-invariants@0.1.0-rc.8(@deepseek-ai/cordis@4.0.1))(@deepseek-ai/dsh-timeout@0.1.0-rc.8(@deepseek-ai/cordis@4.0.1)(@deepseek-ai/dsh-invariants@0.1.0-rc.8(@deepseek-ai/cordis@4.0.1)))
-      '@deepseek-ai/dsh-loop-doctor-detector':
-        specifier: workspace:^
-        version: link:../detector
       '@deepseek-ai/dsh-session':
         specifier: ^0.1.0-rc.8
         version: 0.1.0-rc.8(fbdb1d988541b64ff002d18c4ded7293)
       '@deepseek-ai/dsh-tools':
         specifier: ^0.1.0-rc.8
         version: 0.1.0-rc.8(ac9081d1e007de8a90a707560a8ae1c3)
+      '@hubert-hwk/dsh-loop-doctor-detector':
+        specifier: workspace:^
+        version: link:../detector
 
 packages:
 

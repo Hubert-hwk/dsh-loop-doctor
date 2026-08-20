@@ -20,14 +20,14 @@
  * directly. The sediment is the harness's self-optimization memory — and the
  * only writes this family ever makes are to its own ledger and sediment files.
  *
- * @module @deepseek-ai/dsh-loop-doctor-apply
+ * @module @hubert-hwk/dsh-loop-doctor-apply
  */
 
 import type { Context } from '@deepseek-ai/cordis'
 import type { Session } from '@deepseek-ai/dsh-session'
 import z from '@deepseek-ai/schemastery'
-import type { AdvisableSuggestion } from '@deepseek-ai/dsh-loop-doctor-advisor'
-import { appendAcceptedFix, loadAcceptedFixes, type AcceptedFix } from '@deepseek-ai/dsh-loop-doctor-advisor'
+import type { AdvisableSuggestion } from '@hubert-hwk/dsh-loop-doctor-advisor'
+import { appendAcceptedFix, loadAcceptedFixes, type AcceptedFix } from '@hubert-hwk/dsh-loop-doctor-advisor'
 import { decideAutoApply, normalizeApplyPolicy } from './policy.ts'
 import { ReviewLedger, type ReviewEntry } from './ledger.ts'
 import { acceptedFixFromSuggestion } from './review.ts'

@@ -8,7 +8,7 @@ import {
   normalizeOptions,
   signalKey,
   type DetourSignal,
-} from '@deepseek-ai/dsh-loop-doctor-detector'
+} from '@hubert-hwk/dsh-loop-doctor-detector'
 import {
   compaction,
   injectMessage,

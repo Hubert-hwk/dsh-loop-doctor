@@ -13,7 +13,7 @@
  * {@link analyzeLog} folds a whole log in one shot (replay path). Both end in
  * {@link detectAll}, which derives signals from the accumulated state alone.
  *
- * @module @deepseek-ai/dsh-loop-doctor-detector/patterns
+ * @module @hubert-hwk/dsh-loop-doctor-detector/patterns
  */
 
 import type { SessionEvent } from '@deepseek-ai/dsh-session'

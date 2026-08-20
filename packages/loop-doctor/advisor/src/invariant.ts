@@ -1,12 +1,12 @@
 /**
- * Package-owned invariant companion for `@deepseek-ai/dsh-loop-doctor-advisor`.
- * @module @deepseek-ai/dsh-loop-doctor-advisor/invariant
+ * Package-owned invariant companion for `@hubert-hwk/dsh-loop-doctor-advisor`.
+ * @module @hubert-hwk/dsh-loop-doctor-advisor/invariant
  */
 
 import type { Context } from '@deepseek-ai/cordis'
 import type { InvariantInstaller } from '@deepseek-ai/dsh-invariants'
 
-const PACKAGE_NAME = '@deepseek-ai/dsh-loop-doctor-advisor'
+const PACKAGE_NAME = '@hubert-hwk/dsh-loop-doctor-advisor'
 
 /** Cordis companion plugin name. */
 export const name = 'loop-doctor-advisor-invariant'

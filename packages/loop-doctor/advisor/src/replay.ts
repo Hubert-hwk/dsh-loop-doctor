@@ -10,11 +10,11 @@
  * loop-doctor family: suggestions whose benefit cannot be measured on the log
  * are flagged `verifiedBy: 'expert'` instead and never claimed as proven.
  *
- * @module @deepseek-ai/dsh-loop-doctor-advisor/replay
+ * @module @hubert-hwk/dsh-loop-doctor-advisor/replay
  */
 
 import type { SessionEvent } from '@deepseek-ai/dsh-session'
-import { canonicalizeArgs, type DetourSignal } from '@deepseek-ai/dsh-loop-doctor-detector'
+import { canonicalizeArgs, type DetourSignal } from '@hubert-hwk/dsh-loop-doctor-detector'
 
 /** Result of replaying one signal's log under one fix. */
 export interface ReplayOutcome {

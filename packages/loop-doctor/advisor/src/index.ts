@@ -14,14 +14,14 @@
  * review) applies the suggestion — that boundary is the whole point of a
  * "human-reviewable optimization suggestion".
  *
- * @module @deepseek-ai/dsh-loop-doctor-advisor
+ * @module @hubert-hwk/dsh-loop-doctor-advisor
  */
 
 import type { Context } from '@deepseek-ai/cordis'
 import type { Session, SessionEvent } from '@deepseek-ai/dsh-session'
 import z from '@deepseek-ai/schemastery'
-import type { DetourSignal } from '@deepseek-ai/dsh-loop-doctor-detector'
-import { analyzeLog, signalKey } from '@deepseek-ai/dsh-loop-doctor-detector'
+import type { DetourSignal } from '@hubert-hwk/dsh-loop-doctor-detector'
+import { analyzeLog, signalKey } from '@hubert-hwk/dsh-loop-doctor-detector'
 import { BUILTIN_FIX_PATTERNS, loadFixPatternsFile, type FixPattern } from './fix-patterns.ts'
 import { loadAcceptedFixes, mergePatterns } from './sediment.ts'
 import { suggestFor, type Suggestion } from './suggestions.ts'

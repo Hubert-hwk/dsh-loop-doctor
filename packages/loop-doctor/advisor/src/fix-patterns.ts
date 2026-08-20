@@ -8,10 +8,10 @@
  * them with a JSONL file (`fix-patterns.jsonl`, one `FixPattern` per line)
  * pointed at by the plugin's `fixPatternsFile` config.
  *
- * @module @deepseek-ai/dsh-loop-doctor-advisor/fix-patterns
+ * @module @hubert-hwk/dsh-loop-doctor-advisor/fix-patterns
  */
 
-import type { DetourKind } from '@deepseek-ai/dsh-loop-doctor-detector'
+import type { DetourKind } from '@hubert-hwk/dsh-loop-doctor-detector'
 
 /** What kind of harness change the suggestion proposes. */
 export type SuggestionTarget = 'prompt' | 'tool' | 'skill' | 'config' | 'process'

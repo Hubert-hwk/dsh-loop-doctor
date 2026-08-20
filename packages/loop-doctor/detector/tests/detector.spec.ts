@@ -1,8 +1,8 @@
 import { describe, expect, it } from 'vitest'
 import { Context } from '@deepseek-ai/cordis'
 import SessionStore, { SessionId } from '@deepseek-ai/dsh-session'
-import * as Detector from '@deepseek-ai/dsh-loop-doctor-detector'
-import type { DetourSignal } from '@deepseek-ai/dsh-loop-doctor-detector'
+import * as Detector from '@hubert-hwk/dsh-loop-doctor-detector'
+import type { DetourSignal } from '@hubert-hwk/dsh-loop-doctor-detector'
 import {
   compaction,
   llmRetry,

@@ -12,7 +12,7 @@
  * The tool is deliberately self-referential: mounted on dsh, it can diagnose
  * the very session that called it — "the harness diagnosing its own harness".
  *
- * @module @deepseek-ai/dsh-loop-doctor-tool
+ * @module @hubert-hwk/dsh-loop-doctor-tool
  */
 
 import type { Context } from '@deepseek-ai/cordis'
@@ -23,12 +23,12 @@ import {
   loadAcceptedFixes,
   mergePatterns,
   type AdvisorReport,
-} from '@deepseek-ai/dsh-loop-doctor-advisor'
-import type { DetourKind } from '@deepseek-ai/dsh-loop-doctor-detector'
-import type { SuggestionTarget, ReplayCaps } from '@deepseek-ai/dsh-loop-doctor-advisor'
-import { DEFAULT_OPTIONS, type DetectorOptions } from '@deepseek-ai/dsh-loop-doctor-detector'
-import { BUILTIN_FIX_PATTERNS, DEFAULT_REPLAY_CAPS } from '@deepseek-ai/dsh-loop-doctor-advisor'
-import type { FixPattern } from '@deepseek-ai/dsh-loop-doctor-advisor'
+} from '@hubert-hwk/dsh-loop-doctor-advisor'
+import type { DetourKind } from '@hubert-hwk/dsh-loop-doctor-detector'
+import type { SuggestionTarget, ReplayCaps } from '@hubert-hwk/dsh-loop-doctor-advisor'
+import { DEFAULT_OPTIONS, type DetectorOptions } from '@hubert-hwk/dsh-loop-doctor-detector'
+import { BUILTIN_FIX_PATTERNS, DEFAULT_REPLAY_CAPS } from '@hubert-hwk/dsh-loop-doctor-advisor'
+import type { FixPattern } from '@hubert-hwk/dsh-loop-doctor-advisor'
 import z from '@deepseek-ai/schemastery'
 
 export const name = 'loop-doctor-diagnose'

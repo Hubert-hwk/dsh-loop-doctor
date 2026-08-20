@@ -4,10 +4,10 @@ import { tmpdir } from 'node:os'
 import { join } from 'node:path'
 import { Context } from '@deepseek-ai/cordis'
 import SessionStore, { SessionId, type Session } from '@deepseek-ai/dsh-session'
-import * as Detector from '@deepseek-ai/dsh-loop-doctor-detector'
-import * as Advisor from '@deepseek-ai/dsh-loop-doctor-advisor'
-import type { AdvisableSuggestion } from '@deepseek-ai/dsh-loop-doctor-advisor'
-import * as Apply from '@deepseek-ai/dsh-loop-doctor-apply'
+import * as Detector from '@hubert-hwk/dsh-loop-doctor-detector'
+import * as Advisor from '@hubert-hwk/dsh-loop-doctor-advisor'
+import type { AdvisableSuggestion } from '@hubert-hwk/dsh-loop-doctor-advisor'
+import * as Apply from '@hubert-hwk/dsh-loop-doctor-apply'
 import {
   llmRetry,
   stepStart,

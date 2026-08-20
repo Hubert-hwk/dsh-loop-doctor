@@ -9,7 +9,7 @@
  * the template source; sediment entries are snapshots that override per-context
  * (per-tool, per-`repeat:<tool>`) variants.
  *
- * @module @deepseek-ai/dsh-loop-doctor-advisor/sediment
+ * @module @hubert-hwk/dsh-loop-doctor-advisor/sediment
  */
 
 import type { FixPattern } from './fix-patterns.ts'

@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest'
-import type { DetourSignal } from '@deepseek-ai/dsh-loop-doctor-detector'
+import type { DetourSignal } from '@hubert-hwk/dsh-loop-doctor-detector'
 import {
   DEFAULT_REPLAY_CAPS,
   errorProneToolCallsSimulation,
@@ -8,7 +8,7 @@ import {
   promptBloatSimulation,
   simulationFor,
   verifySignal,
-} from '@deepseek-ai/dsh-loop-doctor-advisor'
+} from '@hubert-hwk/dsh-loop-doctor-advisor'
 import {
   compaction,
   injectMessage,

@@ -7,10 +7,10 @@
  * *rewrite the prose* of a suggestion (P1.5 seam), but it never invents a
  * finding or an action that the rules did not support.
  *
- * @module @deepseek-ai/dsh-loop-doctor-advisor/suggestions
+ * @module @hubert-hwk/dsh-loop-doctor-advisor/suggestions
  */
 
-import type { DetourSignal } from '@deepseek-ai/dsh-loop-doctor-detector'
+import type { DetourSignal } from '@hubert-hwk/dsh-loop-doctor-detector'
 import { BUILTIN_FIX_PATTERNS, type FixPattern, type SuggestionTarget } from './fix-patterns.ts'
 
 /** Hard ceiling on suggestion confidence — a diagnostic never claims certainty. */

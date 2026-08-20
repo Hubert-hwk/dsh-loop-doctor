@@ -14,7 +14,7 @@
  * detour" is answerable from the log alone — no interception, no heuristics
  * over hidden state.
  *
- * @module @deepseek-ai/dsh-loop-doctor-detector
+ * @module @hubert-hwk/dsh-loop-doctor-detector
  */
 
 import type { Context } from '@deepseek-ai/cordis'
