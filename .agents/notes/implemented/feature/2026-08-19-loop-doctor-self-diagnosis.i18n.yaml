@@ -1,0 +1,6 @@
+# Bilingual-pair consistency record (docs/i18n/README.md): the git blob hash of each
+# side as of the last confirmed-consistent state. Both languages carry equal authority;
+# after editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write .agents/notes/implemented/feature/2026-08-19-loop-doctor-self-diagnosis.md
+2026-08-19-loop-doctor-self-diagnosis.md: 27c2cdd9183c98a358d2681e519b7909610b2a52
+2026-08-19-loop-doctor-self-diagnosis.zh.md: ec9afbb5c45f3b335f2ef0c52330131a41b3cb04

@@ -1,0 +1,37 @@
+{
+  // Standalone typecheck/test facade for the loop-doctor family. Mirrors the
+  // compiler profile of deepseek-harness's tsconfig.base.json, but only maps
+  // the four loop-doctor packages to source — everything else resolves through
+  // node_modules (installed from npm).
+  "compilerOptions": {
+    "target": "es2024",
+    "module": "esnext",
+    "moduleResolution": "bundler",
+    "declaration": true,
+    "sourceMap": true,
+    "declarationMap": true,
+    "skipLibCheck": true,
+    "esModuleInterop": true,
+    "allowImportingTsExtensions": true,
+    "rewriteRelativeImportExtensions": true,
+    "verbatimModuleSyntax": false,
+    "strict": true,
+    "noUncheckedIndexedAccess": true,
+    "exactOptionalPropertyTypes": true,
+    "noImplicitOverride": true,
+    "noFallthroughCasesInSwitch": true,
+    "noUnusedLocals": true,
+    "noUnusedParameters": true,
+    "types": ["node"],
+    "paths": {
+      "@deepseek-ai/dsh-loop-doctor-detector": ["./packages/loop-doctor/detector/src"],
+      "@deepseek-ai/dsh-loop-doctor-detector/*": ["./packages/loop-doctor/detector/src/*"],
+      "@deepseek-ai/dsh-loop-doctor-advisor": ["./packages/loop-doctor/advisor/src"],
+      "@deepseek-ai/dsh-loop-doctor-advisor/*": ["./packages/loop-doctor/advisor/src/*"],
+      "@deepseek-ai/dsh-loop-doctor-apply": ["./packages/loop-doctor/apply/src"],
+      "@deepseek-ai/dsh-loop-doctor-apply/*": ["./packages/loop-doctor/apply/src/*"],
+      "@deepseek-ai/dsh-loop-doctor-tool": ["./packages/loop-doctor/tool-diagnose/src"],
+      "@deepseek-ai/dsh-loop-doctor-tool/*": ["./packages/loop-doctor/tool-diagnose/src/*"]
+    }
+  }
+}
