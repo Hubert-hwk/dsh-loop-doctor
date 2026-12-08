@@ -21,7 +21,7 @@ import type { Context } from '@deepseek-ai/cordis'
 import type { Session, SessionEvent } from '@deepseek-ai/dsh-session'
 import z from '@deepseek-ai/schemastery'
 import type { DetourSignal } from '@hubert-hwk/dsh-loop-doctor-detector'
-import { analyzeLog, signalKey } from '@hubert-hwk/dsh-loop-doctor-detector'
+import { analyzeLog, readSessionEvents, signalKey } from '@hubert-hwk/dsh-loop-doctor-detector'
 import { BUILTIN_FIX_PATTERNS, loadFixPatternsFile, type FixPattern } from './fix-patterns.ts'
 import { loadAcceptedFixes, mergePatterns } from './sediment.ts'
 import { suggestFor, type Suggestion } from './suggestions.ts'
@@ -221,7 +221,7 @@ export async function apply(ctx: Context, config: Config): Promise<void> {
     contain(() => {
       const suggestion = suggestFor(signal, patterns)
       if (suggestion === undefined) return
-      const replay = verifySignal(session.events, signal, suggestion.fixPatternId, caps)
+      const replay = verifySignal(readSessionEvents(session), signal, suggestion.fixPatternId, caps)
       /* v8 ignore next -- every detector signal kind/sub has a simulation; replay-undefined is a defensive fall-through */
       const assembled: AdvisableSuggestion = replay === undefined ? suggestion : { ...suggestion, replay }
       ctx.emit('loop-doctor/suggestion', session, assembled)

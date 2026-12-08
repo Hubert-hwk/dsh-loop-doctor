@@ -1,7 +1,7 @@
 {
   "name": "@hubert-hwk/dsh-loop-doctor-detector",
   "description": "Reads dsh's SessionEvent log and detects agent detours (retry storms, tool misuse, context thrash, prompt bloat, effect churn) with deterministic rules — no LLM involved.",
-  "version": "0.1.0-rc.5",
+  "version": "0.1.0-rc.6",
   "publishConfig": {
     "access": "public"
   },
@@ -29,6 +29,9 @@
     "lib"
   ],
   "license": "MIT",
+  "engines": {
+    "dsh": "^0.1.0-rc.8 || ^0.2.0-rc.1"
+  },
   "dependencies": {
     "@deepseek-ai/schemastery": "^3.18.1"
   },

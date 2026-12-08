@@ -1,7 +1,7 @@
 {
   "name": "@hubert-hwk/dsh-loop-doctor-tool",
   "description": "The loop_doctor_diagnose model-facing tool: analyzes a session's SessionEvent log on demand and returns reviewable detour findings plus suggestions.",
-  "version": "0.1.0-rc.5",
+  "version": "0.1.0-rc.6",
   "publishConfig": {
     "access": "public"
   },
@@ -29,6 +29,9 @@
     "lib"
   ],
   "license": "MIT",
+  "engines": {
+    "dsh": "^0.1.0-rc.8 || ^0.2.0-rc.1"
+  },
   "dependencies": {
     "@deepseek-ai/schemastery": "^3.18.1",
     "@hubert-hwk/dsh-loop-doctor-advisor": "workspace:^"

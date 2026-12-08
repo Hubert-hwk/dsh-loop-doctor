@@ -1,7 +1,7 @@
 {
   "name": "dsh-loop-doctor",
   "private": true,
-  "version": "0.1.0-rc.5",
+  "version": "0.1.0-rc.6",
   "description": "Self-diagnosing plugin family for DeepSeek Harness (dsh): deterministic detour detection over the SessionEvent log, replay-verified optimization suggestions, and accepted-fix sediment that grows over time.",
   "type": "module",
   "license": "MIT",

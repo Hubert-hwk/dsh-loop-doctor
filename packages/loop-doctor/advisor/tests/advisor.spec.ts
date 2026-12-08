@@ -2,6 +2,7 @@ import { describe, expect, it } from 'vitest'
 import { mkdtemp, rm, writeFile } from 'node:fs/promises'
 import { tmpdir } from 'node:os'
 import { join } from 'node:path'
+import { fileURLToPath } from 'node:url'
 import { Context } from '@deepseek-ai/cordis'
 import SessionStore, { SessionId } from '@deepseek-ai/dsh-session'
 import * as Detector from '@hubert-hwk/dsh-loop-doctor-detector'
@@ -232,7 +233,7 @@ describe('analyzeAndSuggest pipeline', () => {
 describe('fix-pattern data', () => {
   it('the shipped JSONL matches the built-in patterns', async () => {
     const file = new URL('../fix-patterns.jsonl', import.meta.url)
-    const loaded = await loadFixPatternsFile(file.pathname)
+    const loaded = await loadFixPatternsFile(fileURLToPath(file))
     expect(loaded).toEqual([...BUILTIN_FIX_PATTERNS])
   })
 

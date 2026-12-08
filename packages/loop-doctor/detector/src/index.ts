@@ -50,6 +50,26 @@ export type {
   HookDialect,
 } from './patterns.ts'
 
+/**
+ * Structural reader for a dsh session's event log.
+ * dsh 0.2 replaced the synchronous `session.events` property with
+ * `session.snapshotEvents()`; reading through this interface keeps the
+ * plugin family compatible with both 0.1.x and 0.2.x runtimes.
+ */
+export interface SessionLogReader {
+  readonly events?: readonly SessionEvent[]
+  readonly snapshotEvents?: () => readonly SessionEvent[]
+}
+
+/**
+ * Read a session's event log across dsh 0.1.x (`events`) and 0.2.x (`snapshotEvents()`).
+ * Prefers `snapshotEvents()` when present and falls back to `events ?? []`.
+ */
+export function readSessionEvents(session: SessionLogReader): readonly SessionEvent[] {
+  if (typeof session.snapshotEvents === 'function') return session.snapshotEvents()
+  return session.events ?? []
+}
+
 export const name = 'loop-doctor-detector'
 
 /** Required services: the session store owns the firehose and the live-session sweep. */
@@ -126,7 +146,7 @@ export function apply(ctx: Context, config: Config): void {
     if (records.has(session)) return
     const record: SessionRecord = { analysis: createAnalysis(), emitted: new Set() }
     records.set(session, record)
-    for (const event of session.events) {
+    for (const event of readSessionEvents(session)) {
       foldAnalysis(record.analysis, event, options)
     }
     checkpoint(session, record)

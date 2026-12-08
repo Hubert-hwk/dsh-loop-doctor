@@ -26,7 +26,7 @@ import {
 } from '@hubert-hwk/dsh-loop-doctor-advisor'
 import type { DetourKind } from '@hubert-hwk/dsh-loop-doctor-detector'
 import type { SuggestionTarget, ReplayCaps } from '@hubert-hwk/dsh-loop-doctor-advisor'
-import { DEFAULT_OPTIONS, type DetectorOptions } from '@hubert-hwk/dsh-loop-doctor-detector'
+import { DEFAULT_OPTIONS, readSessionEvents, type DetectorOptions } from '@hubert-hwk/dsh-loop-doctor-detector'
 import { BUILTIN_FIX_PATTERNS, DEFAULT_REPLAY_CAPS } from '@hubert-hwk/dsh-loop-doctor-advisor'
 import type { FixPattern } from '@hubert-hwk/dsh-loop-doctor-advisor'
 import z from '@deepseek-ai/schemastery'
@@ -269,7 +269,7 @@ export function apply(ctx: Context, config: Config): void {
         ? []
         : await loadAcceptedFixes(sedimentFile)
       const patterns: readonly FixPattern[] = mergePatterns(BUILTIN_FIX_PATTERNS, accepted)
-      const report = analyzeAndSuggest(session.events, String(sessionId), patterns, config, config.replayCaps)
+      const report = analyzeAndSuggest(readSessionEvents(session), String(sessionId), patterns, config, config.replayCaps)
       return projectReport(report, String(sessionId))
     },
   }))
